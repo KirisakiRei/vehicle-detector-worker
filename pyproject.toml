@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "detector-worker"
 version = "0.1.0"
 description = "Native 24/7 vehicle detection and virtual line counting worker"
-license = { text = "AGPL-3.0-or-later" }
+license = "AGPL-3.0-or-later"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "av>=13.0.0",
