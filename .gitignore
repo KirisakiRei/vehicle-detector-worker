@@ -1,0 +1,36 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Local secrets and runtime state
+.env
+.env.*
+!.env.example
+data/
+outbox/
+*.sqlite
+*.db
+*.log
+
+# Model weights, datasets, training runs, and media samples
+models/
+datasets/
+runs/
+samples/
+*.pt
+*.onnx
+*.engine
+*.mp4
+*.avi
+*.mkv
+
+# OS metadata
+.DS_Store
+Thumbs.db

@@ -1,0 +1,69 @@
+cameras:
+  - camera_id: cam-sample-road-r4
+    site_id: site-dev-samples
+    config_version: 1
+    gate_type: four_wheeler
+    target_fps: 15
+    confidence_threshold: 0.35
+    min_track_frames: 3
+    track_buffer_seconds: 6.0
+    count_ttl_seconds: 180.0
+    roi_polygon:
+      - { x: 0.38, y: 0.12 }
+      - { x: 0.65, y: 0.12 }
+      - { x: 0.99, y: 0.98 }
+      - { x: 0.01, y: 0.98 }
+    counting_zone:
+      entry_line:
+        - { x: 0.18, y: 0.55 }
+        - { x: 0.85, y: 0.55 }
+      exit_line:
+        - { x: 0.10, y: 0.68 }
+        - { x: 0.94, y: 0.68 }
+      in_direction: entry_to_exit
+
+  - camera_id: cam-sample-highway-r4
+    site_id: site-dev-samples
+    config_version: 1
+    gate_type: four_wheeler
+    target_fps: 30
+    confidence_threshold: 0.30
+    min_track_frames: 3
+    track_buffer_seconds: 5.0
+    count_ttl_seconds: 120.0
+    roi_polygon:
+      - { x: 0.28, y: 0.25 }
+      - { x: 0.72, y: 0.25 }
+      - { x: 0.97, y: 0.98 }
+      - { x: 0.01, y: 0.98 }
+    counting_zone:
+      entry_line:
+        - { x: 0.14, y: 0.58 }
+        - { x: 0.82, y: 0.58 }
+      exit_line:
+        - { x: 0.06, y: 0.72 }
+        - { x: 0.92, y: 0.72 }
+      in_direction: entry_to_exit
+
+  - camera_id: cam-gate-north-moto
+    site_id: site-mall-central
+    config_version: 1
+    gate_type: motorcycle
+    target_fps: 15
+    confidence_threshold: 0.28
+    min_track_frames: 4
+    track_buffer_seconds: 6.0
+    count_ttl_seconds: 180.0
+    roi_polygon:
+      - { x: 0.10, y: 0.25 }
+      - { x: 0.90, y: 0.25 }
+      - { x: 0.95, y: 0.95 }
+      - { x: 0.05, y: 0.95 }
+    counting_zone:
+      entry_line:
+        - { x: 0.15, y: 0.58 }
+        - { x: 0.85, y: 0.58 }
+      exit_line:
+        - { x: 0.15, y: 0.68 }
+        - { x: 0.85, y: 0.68 }
+      in_direction: entry_to_exit

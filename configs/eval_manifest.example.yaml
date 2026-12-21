@@ -1,0 +1,13 @@
+cameras_config: ./cameras.example.yaml
+cases:
+  - name: sample_road_r4
+    camera_id: cam-sample-road-r4
+    video_path: ../samples/sample_road.mp4
+    expected_in: 0
+    expected_out: 0
+
+  - name: sample_highway_fast
+    camera_id: cam-sample-highway-r4
+    video_path: ../samples/sample_highway.mp4
+    expected_in: 0
+    expected_out: 0
